@@ -1,0 +1,43 @@
+# Environment and credentials
+.env
+.env.*
+*.env
+*.env.*
+.envrc*
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+credentials*
+*credentials*.json
+secrets/
+service-account*.json
+service_account*.json
+.aws/
+.azure/
+.gcloud/
+.git-credentials
+
+# Local databases, exports and private data
+*.db
+*.sqlite*
+*.bak
+*.dump
+*.csv
+*.xlsx
+*.xls
+*.parquet
+data/
+private/
+backups/
+logs/
+
+# Local tools
+.venv/
+__pycache__/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

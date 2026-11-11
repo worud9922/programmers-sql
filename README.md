@@ -1,2 +1,37 @@
-# programmers-sql
-This is an auto push repository for Baekjoon Online Judge created with [BaekjoonHub](https://github.com/BaekjoonHub/BaekjoonHub).
+# Programmers SQL
+
+SQL 문제를 풀고, 사용한 문법과 다시 확인할 내용을 기록합니다. 풀이 코드는 MySQL 문법을 기준으로 합니다.
+
+## 풀이 목록
+
+| 난이도 | 문제 | 주요 개념 | 코드 |
+| --- | --- | --- | --- |
+| Level 2 | [조건에 부합하는 중고거래 상태 조회하기](%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/2/164672.%E2%80%85%EC%A1%B0%EA%B1%B4%EC%97%90%E2%80%85%EB%B6%80%ED%95%A9%ED%95%98%EB%8A%94%E2%80%85%EC%A4%91%EA%B3%A0%EA%B1%B0%EB%9E%98%E2%80%85%EC%83%81%ED%83%9C%E2%80%85%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0/) | CASE · 날짜 조건 · 내림차순 정렬 | [SQL](%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/2/164672.%E2%80%85%EC%A1%B0%EA%B1%B4%EC%97%90%E2%80%85%EB%B6%80%ED%95%A9%ED%95%98%EB%8A%94%E2%80%85%EC%A4%91%EA%B3%A0%EA%B1%B0%EB%9E%98%E2%80%85%EC%83%81%ED%83%9C%E2%80%85%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0/%EC%A1%B0%EA%B1%B4%EC%97%90%E2%80%85%EB%B6%80%ED%95%A9%ED%95%98%EB%8A%94%E2%80%85%EC%A4%91%EA%B3%A0%EA%B1%B0%EB%9E%98%E2%80%85%EC%83%81%ED%83%9C%E2%80%85%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0.sql) |
+
+## 정리한 개념
+
+- [SQL 패턴 메모](notes/sql-patterns.md): 상태값 변환, 날짜 조건, 정렬
+- 각 문제 폴더의 README: 원문 링크와 제출 당시 기록
+- 각 문제 폴더의 SQL: 제출한 풀이
+
+## 저장소 구조
+
+```text
+프로그래머스/
+└─ 난이도/
+   └─ 문제번호. 문제명/
+      ├─ README.md
+      └─ 풀이.sql
+notes/
+└─ sql-patterns.md
+```
+
+## 기록 방식
+
+문제를 푼 뒤 핵심 조건, 사용한 문법, 놓친 부분을 짧게 남깁니다. 단순히 정답 코드를 모으는 것에서 그치지 않고 다른 조건에서도 같은 방식이 맞는지 확인하는 것을 목표로 합니다.
+
+문제별 자동 업로드 경로는 [BaekjoonHub](https://github.com/BaekjoonHub/BaekjoonHub)의 기존 구조를 유지합니다. 새 풀이를 추가하면 위 목록과 필요한 개념 메모도 갱신합니다.
+
+## 데이터 관리
+
+이 저장소에는 문제 풀이와 개인 메모만 보관합니다. 회사 코드·업무 쿼리·실제 데이터·DB 접속정보·환경 파일·데이터베이스 백업은 올리지 않습니다. 문제 설명의 권리는 원 제공처에 있으며, 각 문제 README에서 원문으로 연결됩니다.
